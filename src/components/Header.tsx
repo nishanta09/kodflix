@@ -26,11 +26,11 @@ const Header: React.FC = () => {
         <div className="flex items-center space-x-8">
           <h1 className="text-red-600 text-3xl font-bold">NETFLIX</h1>
           <nav className="hidden md:flex space-x-6">
-            <a href="#" className="text-white hover:text-gray-300 transition-colors">Home</a>
-            <a href="#" className="text-white hover:text-gray-300 transition-colors">TV Shows</a>
-            <a href="#" className="text-white hover:text-gray-300 transition-colors">Movies</a>
-            <a href="#" className="text-white hover:text-gray-300 transition-colors">New & Popular</a>
-            <a href="#" className="text-white hover:text-gray-300 transition-colors">My List</a>
+            <button className="text-white hover:text-gray-300 transition-colors bg-transparent border-none cursor-pointer">Home</button>
+            <button className="text-white hover:text-gray-300 transition-colors bg-transparent border-none cursor-pointer">TV Shows</button>
+            <button className="text-white hover:text-gray-300 transition-colors bg-transparent border-none cursor-pointer">Movies</button>
+            <button className="text-white hover:text-gray-300 transition-colors bg-transparent border-none cursor-pointer">New & Popular</button>
+            <button className="text-white hover:text-gray-300 transition-colors bg-transparent border-none cursor-pointer">My List</button>
           </nav>
         </div>
         <div className="flex items-center space-x-4">
